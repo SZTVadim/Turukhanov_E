@@ -3,7 +3,7 @@ page.get_by_placeholder("Поиск")
 page.locator('input[placeholder="Поиск"]')
 page.locator(.oxd-main-menu-search)
 page.locator(.oxd-input--active)
-page.locator(//input[@placeholder="Поиск"])
+page.locator(//input[@placeholder="Search"])
 
 Кнопка свернуть боковую панель
 page.locator("button.oxd-main-menu-button")
