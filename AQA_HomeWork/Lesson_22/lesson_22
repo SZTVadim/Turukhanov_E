@@ -1,28 +1,36 @@
-Локаторы Поиск placeholder="Поиск"
-page.get_by_placeholder("Поиск")
-page.locator('input[placeholder="Поиск"]')
-page.locator(.oxd-main-menu-search)
-page.locator(.oxd-input--active)
-page.locator(//input[@placeholder="Search"])
+# Поиск: placeholder="Search"
+page.get_by_placeholder("Search")
+page.locator('input[placeholder="Search"]')
+page.locator(".oxd-main-menu-search")
+page.locator(".oxd-input--active")
+page.locator('//input[@placeholder="Search"]')
 
-Кнопка свернуть боковую панель
+# Кнопка свернуть боковую панель
 page.locator("button.oxd-main-menu-button")
 
-Боковая панель кнопка Dashboard
+# Dashboard в боковой панели
 page.get_by_text("Dashboard")
 page.locator('//span[text()="Dashboard"]')
-page.locator(a[href="/web/index.php/dashboard/index"])
+page.locator('a[href="/web/index.php/dashboard/index"]')
 
-Блок My Actions
+# Блок My Actions
 expect(page.get_by_text("My Actions")).to_be_visible()
 page.locator('.orangehrm-dashboard-widget-name:text-is("My Actions")')
 
-Кнопка Upgrade
+# Кнопка Upgrade
 page.get_by_role("button", name="Upgrade")
 page.locator("button.orangehrm-upgrade-button")
 
-Шестеренка
-page.locator(.orangehrm-leave-card-icon)
-page.locator(//i[contains(@class, 'orangehrm-leave-card-icon')])
-в блоке
-page.locator(.oxd-text.oxd-text--span[title='Engineering'])
+# Кнопка меню ползователя
+page.locator(".oxd-userdropdown-tab")
+# Имя пользователя
+page.locator(".oxd-userdropdown-name")
+# Стрелка раскрытия меню
+page.locator(".oxd-userdropdown-icon")
+
+# Шестерёнка
+page.locator(".orangehrm-leave-card-icon")
+page.locator("//i[contains(@class, 'orangehrm-leave-card-icon')]")
+
+# Элемент с title="Engineering"
+page.locator(".oxd-text.oxd-text--span[title='Engineering']")
